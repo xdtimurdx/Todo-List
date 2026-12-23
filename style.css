@@ -156,3 +156,7 @@ h1 {
     background-color: var(--danger);
 
 }
+
+p {
+    color: var(--text-main)
+}
