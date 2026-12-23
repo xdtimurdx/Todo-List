@@ -1,7 +1,7 @@
 let tasks = JSON.parse(localStorage.getItem("tasks")) || [];
 
 function saveToStorage() {
-    localStorage.setItem("tasks", JSON.stringify());
+    localStorage.setItem("tasks", JSON.stringify(tasks));
 }
 
 
