@@ -20,11 +20,18 @@
         <div id="popup" class="popup-overlay">
             <div class="popup-box">
                 <p>New Task</p>
-                <input type="text" id="taskinput" placeholder="Task">
-                <input type="time" id="timeinput">
-                <input type="date" id="dateinput">
-                <button onclick="closepopup()">Close</button>
-                <button
+                
+                <input type="text" id="taskinput" placeholder="Task" class="textbox">
+
+                <div class="row1">
+                    <input type="time" id="timeinput" class="timebox" value="09:00">
+                    <input type="date" id="dateinput" class="datebox">
+
+                </div>
+                    <div class="row2">
+                    <button onclick="closepopup()">Close</button>
+                    <button onclick="saveTask()">Save</button>
+                </div>
             </div>
         </div>
 

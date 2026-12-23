@@ -4,7 +4,7 @@
     --item-bg: #322452;      
     --accent: #8b5cf6;      
     --accent-hover: #7c3aed;  
-    --danger: #e11d74;        
+    --danger: #9c1365;        
     --text-main: #f3e8ff;     
     --text-muted: #a78bfa;
 }
@@ -24,7 +24,7 @@ h1 {
 
 .add_task {
     display: block;
-    height: 100px;
+    height: 50px;
     width: 150px;
     margin: 20px auto 0;
 
@@ -65,5 +65,94 @@ h1 {
     border-radius:10px;
     padding: 20px;
     width: 280px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.textbox {
+    color: var(--text-main);
+    background-color: var(--item-bg);
+    border: 2px solid var(--accent);
+    border-radius: 2px;
+    height:20px;
+    width:auto;
+}
+
+.textbox::placeholder {
+    color: var(--text-muted);
+    text-align: center;
+}
+
+.timebox {
+    color: var(--text-muted);
+    color-scheme: dark;
+    background-color: var(--item-bg);
+    border: 2px solid var(--accent);
+    border-radius: 2px;
+    height: 20px;
+    width: auto;
+}
+
+.datebox {
+    color: var(--text-muted);
+    color-scheme: dark;
+    background-color: var(--item-bg);
+    border: 2px solid var(--accent);
+    border-radius: 2px;
+    height:20px;
+    width: auto;
+}
+
+#dateinput {
+    background-color:var(--item-bg);
+    color: var(--text-muted);
+    color-scheme: dark;
+    border: 2px solid var(--accent);
+    border-radius: 2px;
+    height: 20px;
+}
+
+#dateinput::-webkit-datetime-edit,
+#dateinput::-webkit-datetime-edit-month-field,
+#dateinput::-webkit-datetime-edit-day-field,
+#dateinput::-webkit-datetime-edit-year-field,
+#dateinput::-webkit-datetime-edit-text {
+    color: var(--text-muted) !important;
+    -webkit-text-fill-color: var(--text-muted) !important;
+    opacity: 1 !important;
+}
+
+#tasklist {
+    list-style: none;
+    padding :0;
+    margin-top: 20px;
+    width: 100%;
+}
+
+#tasklist li {
+    background-color: var(--item-bg);
+    color: var(--text-main);
+    border: 2px solid var(--accent);
+    border-radius: 4px;
+    padding: 8px;
+    margin-bottom: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+.Delete-btn {
+    background-color: var(--item-bg);
+    color: var(--text-main);
+    border: 2px solid var(--accent);
+    border-radius: 2px;
+    cursor: pointer;
+}
+
+.Delete-btn:hover {
+    background-color: var(--danger);
 
 }
