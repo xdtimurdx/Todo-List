@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Todo List</title>
+        <link rel ="stylesheet" href="style.css"
+    </head>
+
+    <body>
+        <div class="box">
+            <h1>Todo List</h1>
+        </div>
+
+        <div >
+            <button class="add_task" onclick="openpopup()">Add Task</button>
+
+        </div>
+
+        <ul id="tasklist"></ul>
+
+        <div id="popup" class="popup-overlay">
+            <div class="popup-box">
+                <p>New Task</p>
+                <input type="text" id="taskinput" placeholder="Task">
+                <input type="time" id="timeinput">
+                <input type="date" id="dateinput">
+                <button onclick="closepopup()">Close</button>
+                <button
+            </div>
+        </div>
+
+    <script src="script.js"></script>
+    </body>
+    </html>
