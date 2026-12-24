@@ -2,9 +2,6 @@
 
 A simple web-based Todo List app built with HTML, CSS, and JavaScript.
 
-Main Branch works as a python program 
-Website-branch works same but in a browser window
-
 ## Why I Made This
 
 I built this project to keep track of my daily tasks and to learn how to make web applications that save information locally in the browser using `localStorage`.
