@@ -27,3 +27,7 @@ I built this project to keep track of my daily tasks and to learn how to make we
 
 
 <img width="254" height="233" alt="image" src="https://github.com/user-attachments/assets/e79a5949-1a7d-4953-a696-5908a0ed1188" />
+
+<img width="1791" height="641" alt="image" src="https://github.com/user-attachments/assets/a9c2ae3c-a341-47df-9391-3417c47f66e1" />
+
+<img width="1789" height="1035" alt="image" src="https://github.com/user-attachments/assets/c8317a36-23ae-4f4c-b99d-55e250196101" />
